@@ -1,0 +1,6 @@
+node_modules/
+dist/
+trust.db
+trust.db-wal
+trust.db-shm
+.env

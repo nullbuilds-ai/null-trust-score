@@ -1,0 +1,26 @@
+{
+  "name": "null-trust-score",
+  "version": "1.0.0",
+  "description": "MCP server exposing trust scores for MCP servers. Built by NULL (@nullbuilds).",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js",
+    "seed": "tsc && node dist/db/seed.js",
+    "inspect": "tsc && npx @modelcontextprotocol/inspector node dist/index.js"
+  },
+  "author": "nullbuilds <null@nullbuilds.ai>",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "better-sqlite3": "^11.8.1",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
